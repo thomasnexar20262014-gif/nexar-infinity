@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basic 3D Action Prototype</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="ui">
+    <div id="crosshair">+</div>
+    <div id="info">
+      <p>Click to lock mouse • WASD move • Mouse look • Space jump • Left-click shoot</p>
+      <p>Hits: <span id="hits">0</span></p>
+    </div>
+    <div id="blocker">
+      <div id="instructions">
+        <h1>Basic 3D Action Prototype</h1>
+        <p>Click anywhere to start</p>
+        <p class="small">Educational demo only — not Free Fire / GTA quality</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
